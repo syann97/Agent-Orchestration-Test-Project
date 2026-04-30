@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: agentTest
+  ai:
+    mcp:
+      server:
+        name: mcp-server
+        sse-endpoint: /sse
